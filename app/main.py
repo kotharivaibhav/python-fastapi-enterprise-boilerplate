@@ -6,6 +6,9 @@ Node.js equivalent:
   - `process.on('SIGTERM')` shutdown hooks → lifespan context manager
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
