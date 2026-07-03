@@ -26,13 +26,10 @@ venv/
 ENV/
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -49,3 +46,5 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
